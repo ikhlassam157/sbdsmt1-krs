@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+p{
+    margin: 0;
+}
+.main{
+    position: relative;
+    padding: 8rem 4rem 4rem 4rem;
+    /* max-height: 100vh; */
+}
+.main .kiri{
+    padding: 5rem 0;
+}
+.main .kiri h3{
+    font-size: 3rem;
+}
+.main .kiri h3 span{
+    font-size: 3.5rem;
+    color: #62109F;
+    font-weight: 600;
+}
+/* about us */
+.main .atas h3{
+    font-size: 4rem;
+    color: #62109F;
+}
+.main .atas p{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: -10px;
+}
+.main .bawah img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+/* profile */
+.box{
+    width: 100%;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+.box input{
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.box label{
+    font-size: 14px;
+    font-weight: 500;
+    margin: 5px 2px;
+}
+.box .btn-profile{
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #62109F;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+/* krs */
+.box table tr td:last-child{
+    padding: 7px 4rem;
+}
+.krs-data{
+    height: 340px;
+    max-height: 340px;
+    overflow-y: scroll;
+}
+.krs-data tr th{
+    padding: 10px;
+}
+.krs-data .btn-krs{
+    font-size: 20px;
+    color: #62109F;
+    border: none;
+    background: none;
+}
+.krs-detail{
+    height: 440px;
+    max-height: 440px;
+    overflow-y: scroll;
+}
+
+/* Detail krs superadmin */
+button.hapus{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    background-color: red;
+    border: none;
+}

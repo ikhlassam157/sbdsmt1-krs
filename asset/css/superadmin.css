@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.main{
+    padding: 8rem;
+    position: relative;
+}
+.btn-tambah{
+    border: 2px solid #62109F;
+    background-color: #fff;
+    padding: 0 25px;
+    border-radius: 3px;
+    font-weight: 500;
+    color: #62109F;
+}
+.btn-tambah:hover{
+    background-color: #62109F;
+    border: 2px solid #62109F;
+    color: #fff;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+table th{
+    background-color: #28272C !important;
+    color: #fff;
+    padding: 12px 0 !important;
+}
+table tr td{
+    height: 60px;
+    vertical-align: middle;
+}
+table .aksi{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+table .aksi a,
+table .aksi button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    border: none;
+}
+table .aksi .edit{
+    background-color: green;
+}
+table .aksi .hapus{
+    cursor: pointer;
+    background-color: red;
+}
+table .aksi .tambah{
+    background-color: #0E21A0;
+}
+.footer{
+    font-size: 14px;
+    font-weight: 400;
+    color: #3f3f3f;
+    position: absolute;
+    bottom: 15px;
+    left: 40%;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    z-index: 999;
+    background: white;
+    width: 400px;
+    /* margin: 15% auto; */
+    padding: 2rem;
+    border-radius: 5px;
+}
+.form-input{
+    margin: 10px 0;
+    position: relative;
+}
+.form-input .eye-pw{
+    position: absolute;
+    right: 10px;
+    top: 40px;
+    cursor: pointer;
+}
+.form-input label{
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+.form-input input{
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+.form-input select{
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+.tombol{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.tombol button{
+    width: 80%;
+    padding: 8px 16px;
+    font-weight: 500;
+    background-color: #62109F;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.tombol a{
+    width: 20%;
+    font-weight: 500;
+    padding: 8px 16px;
+    background-color: #eee;
+    color: #000;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
